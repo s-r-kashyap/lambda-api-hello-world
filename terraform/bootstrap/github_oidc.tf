@@ -31,7 +31,7 @@ resource "aws_iam_role" "github_actions" {
           }
           # StringLike is required when using the * wildcard (covers both PRs and main)
           StringLike = {
-            "token.actions.githubusercontent.com:sub" = "repo:${var.github_repo}:*"
+            "token.actions.githubusercontent.com:sub" = "repo:s-r-kashyap@71712951/lambda-api-hello-world@1500132400:*"
           }
         }
       }

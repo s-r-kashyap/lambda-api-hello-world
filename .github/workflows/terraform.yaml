@@ -34,9 +34,6 @@ jobs:
       - name: Terraform Init
         run: terraform init
 
-      - name: Select Workspace (dev)
-        run: terraform workspace select dev || terraform workspace new dev
-
       - name: Terraform Format Check
         run: terraform fmt -check -recursive
 
