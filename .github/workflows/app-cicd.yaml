@@ -13,7 +13,7 @@ jobs:
   build-and-deploy:
     runs-on: ubuntu-latest
     env:
-      ENV: dev
+      ENV: default
       PROJECT: lambda-api-hello-world
 
     steps:
